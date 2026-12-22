@@ -1,6 +1,6 @@
 cask "meteobaras" do
-  version "0.6"
-  sha256 "3fbf29913fa37c2dd9722360ef5190735333f3c68004e002dac09ce559780989"
+  version "0.6.1"
+  sha256 "a4be8c8c447d66d0eee62f845c83f60fd21fb119381304b97e206302c7b5a240"
 
   url "https://github.com/fosron/MeteoBaras/releases/download/v#{version}/MeteoBaras-v#{version}.zip"
   name "MeteoBaras"
